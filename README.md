@@ -1,1 +1,1 @@
-# odin-recipes
+A simple html project to practice the knowledge I have acquired during The Odin Project until this stage.
