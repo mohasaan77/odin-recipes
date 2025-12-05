@@ -3,15 +3,40 @@
     <head>
         <meta charset="UTF-8">
         <title>Odin Recipes</title>
+        <link rel="stylesheet" href="./style.css">
     </head>
 
     <body>
-        <h1>Odin Recipes</h1>
+        <header class="heading-container">
+            <h1>Vadmacska Recipes</h1>
+            <p>Home for the best recipes on the internet!</p>
+        </header>
 
-        <ul>
-            <li><a href="./recipes/carbonara.html">Spaghetti Carbonara</a></li>
-            <li><a href="./recipes/bruschetta.html">Double Tomato Bruschetta</a></li>
-            <li><a href="./recipes/tiramisu.html">Tiramisu</a></li>
-        </ul>
+        <section class="recipe-container">
+            <div class="recipe-card">
+                <img class="card-image" src="./images/carbonara.jpg"/>
+                <div class="recipe-content">
+                    <h2>Spaghetti Carbonara</h2>
+                    <a class="nav-btn" href="./recipes/carbonara.html">View Recipe</a>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <img class="card-image" src="./images/bruschetta.jpg"/>
+                <div class="recipe-content">
+                    <h2>Double Tomato Bruschetta</h2>
+                    <a class="nav-btn" href="./recipes/bruschetta.html">View Recipe</a>
+                </div>
+            </div>
+
+            <div class="recipe-card">
+                <img class="card-image" src="./images/tiramisu.jpg"/>
+                <div class="recipe-content">
+                    <h2>Tiramisu</h2>
+                    <a class="nav-btn" href="./recipes/tiramisu.html">View Recipe</a>
+                </div>
+            </div>
+        </section>
+        
     </body>
 </html>
